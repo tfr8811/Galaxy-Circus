@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://boy2i3jpqdfcv"]
+
+[ext_resource type="Script" uid="uid://cd4nvtxvq5hm5" path="res://Scenes/Platforms/moving_platform.gd" id="1_xmtbs"]
+[ext_resource type="Texture2D" uid="uid://brt50lg0axvgw" path="res://Assets/Platform.png" id="2_3nhrq"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jvja5"]
+radius = 4.0
+height = 38.0
+
+[node name="MovingPlatform" type="StaticBody2D" unique_id=672745828]
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("1_xmtbs")
+speed = -100
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=561049267]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_jvja5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=511055795]
+texture = ExtResource("2_3nhrq")

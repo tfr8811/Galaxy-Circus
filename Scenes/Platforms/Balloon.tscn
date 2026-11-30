@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ojcndqeanukn"]
+
+[ext_resource type="Texture2D" uid="uid://dbt006261on47" path="res://Assets/Balloon.png" id="1_ip6vl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_12d10"]
+radius = 3.2142856
+
+[node name="Balloon" type="Node2D" unique_id=949597587]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1694375821]
+position = Vector2(6, 4)
+texture = ExtResource("1_ip6vl")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1535516757]
+scale = Vector2(2.8, 2.8)
+collision_layer = 3
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=917523236]
+shape = SubResource("CircleShape2D_12d10")

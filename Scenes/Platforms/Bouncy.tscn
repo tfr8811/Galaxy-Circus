@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bq1wfelr0s3jf"]
+
+[ext_resource type="Texture2D" uid="uid://bd234rpbm7hwd" path="res://Assets/Ball.png" id="1_gisrl"]
+[ext_resource type="Script" uid="uid://b2lnaja63gsl" path="res://Scenes/Platforms/bouncy.gd" id="1_nr0by"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_12d10"]
+radius = 3.9285712
+
+[sub_resource type="SphereMesh" id="SphereMesh_jdfw3"]
+radius = 10.0
+height = 20.0
+
+[node name="BasicCirclePlanet" type="Node2D" unique_id=949597587]
+script = ExtResource("1_nr0by")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1694375821]
+texture = ExtResource("1_gisrl")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1535516757]
+scale = Vector2(2.8, 2.8)
+collision_layer = 3
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=917523236]
+shape = SubResource("CircleShape2D_12d10")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D" unique_id=218030157]
+visible = false
+mesh = SubResource("SphereMesh_jdfw3")

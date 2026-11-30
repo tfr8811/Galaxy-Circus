@@ -1,0 +1,577 @@
+[gd_scene format=3 uid="uid://lc80nggckrrc"]
+
+[ext_resource type="PackedScene" uid="uid://dufwsln38xh1x" path="res://Scenes/Player/GravityPlayer.tscn" id="1_84suh"]
+[ext_resource type="PackedScene" uid="uid://b5wigbx6hegpb" path="res://Scenes/Platforms/BasicCirclePlanet.tscn" id="2_wpsyg"]
+[ext_resource type="PackedScene" uid="uid://bsey7fve38ewd" path="res://Scenes/Platforms/Ground.tscn" id="4_2biyt"]
+[ext_resource type="PackedScene" uid="uid://ojcndqeanukn" path="res://Scenes/Platforms/Balloon.tscn" id="4_p0t6k"]
+[ext_resource type="Texture2D" uid="uid://dpba2md5wohel" path="res://Assets/Swirl1.png" id="5_llm2o"]
+[ext_resource type="Script" uid="uid://sf1x427wygwu" path="res://Maps/spinning.gd" id="5_p0t6k"]
+[ext_resource type="PackedScene" uid="uid://bq1wfelr0s3jf" path="res://Scenes/Platforms/Bouncy.tscn" id="7_pete1"]
+[ext_resource type="Texture2D" uid="uid://dktlbul2vqoaf" path="res://Assets/FerrisWheel.png" id="8_qbqnr"]
+[ext_resource type="PackedScene" uid="uid://cdj8wt0jtw2rl" path="res://Scenes/Platforms/Ferris.tscn" id="9_1f15v"]
+[ext_resource type="Texture2D" uid="uid://b4268kognu4y" path="res://Assets/Ferris2.png" id="10_gy4n0"]
+[ext_resource type="PackedScene" uid="uid://ch46qaofkluv7" path="res://Scenes/Platforms/Eyeball.tscn" id="11_gy4n0"]
+[ext_resource type="Script" uid="uid://cpd73cp1ha34t" path="res://Maps/alternator.gd" id="12_p3s4m"]
+[ext_resource type="Texture2D" uid="uid://cmtu2x8uxaox3" path="res://Assets/WatchChain.png" id="13_ybviv"]
+[ext_resource type="PackedScene" uid="uid://bekrfmlurrtrg" path="res://Scenes/Platforms/Watch.tscn" id="14_ybviv"]
+[ext_resource type="Texture2D" uid="uid://du128c0awp63m" path="res://Assets/Audience.png" id="15_efig8"]
+[ext_resource type="Texture2D" uid="uid://dqlu2lys5yro6" path="res://Assets/AudienceMembers.png" id="16_cuuno"]
+[ext_resource type="Script" uid="uid://b2lnaja63gsl" path="res://Scenes/Platforms/bouncy.gd" id="17_cuuno"]
+[ext_resource type="PackedScene" uid="uid://boy2i3jpqdfcv" path="res://Scenes/Platforms/MovingPlatform.tscn" id="18_7tm47"]
+[ext_resource type="PackedScene" uid="uid://bivcver8allvv" path="res://Scenes/Platforms/End.tscn" id="19_nufih"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rptwj"]
+size = Vector2(134, 1224.8418)
+
+[node name="GravityLevel" type="Node2D" unique_id=822927042]
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=885670820]
+z_index = -2
+offset_left = 44.0
+offset_top = -1449.0
+offset_right = 60.0
+offset_bottom = 80.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1327357922]
+z_index = -2
+offset_left = 60.0
+offset_top = -1449.0
+offset_right = 74.0
+offset_bottom = 83.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=418840529]
+z_index = -2
+offset_left = 9.0
+offset_top = -1449.0
+offset_right = 26.0
+offset_bottom = 80.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="." unique_id=1154894778]
+z_index = -2
+offset_left = 26.0
+offset_top = -1449.0
+offset_right = 44.0
+offset_bottom = 83.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="." unique_id=1468006995]
+z_index = -2
+offset_left = -26.0
+offset_top = -1449.0
+offset_right = -9.0
+offset_bottom = 76.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="." unique_id=1858765928]
+z_index = -2
+offset_left = -9.0
+offset_top = -1449.0
+offset_right = 9.0
+offset_bottom = 79.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="." unique_id=1500033945]
+z_index = -2
+offset_left = -60.0
+offset_top = -1449.0
+offset_right = -44.0
+offset_bottom = 76.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect9" type="ColorRect" parent="." unique_id=407685278]
+z_index = -2
+offset_left = -44.0
+offset_top = -1449.0
+offset_right = -26.0
+offset_bottom = 79.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect11" type="ColorRect" parent="." unique_id=72187998]
+z_index = -2
+offset_left = -74.0
+offset_top = -1449.0
+offset_right = -60.0
+offset_bottom = 79.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect10" type="ColorRect" parent="." unique_id=1527312759]
+z_index = -2
+offset_left = 178.0
+offset_top = -1449.0
+offset_right = 194.0
+offset_bottom = 80.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect12" type="ColorRect" parent="." unique_id=353322938]
+z_index = -2
+offset_left = 194.0
+offset_top = -1449.0
+offset_right = 208.0
+offset_bottom = 83.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect13" type="ColorRect" parent="." unique_id=22880721]
+z_index = -2
+offset_left = 143.0
+offset_top = -1449.0
+offset_right = 160.0
+offset_bottom = 80.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect14" type="ColorRect" parent="." unique_id=269543940]
+z_index = -2
+offset_left = 160.0
+offset_top = -1449.0
+offset_right = 178.0
+offset_bottom = 83.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect15" type="ColorRect" parent="." unique_id=1380876971]
+z_index = -2
+offset_left = 108.0
+offset_top = -1449.0
+offset_right = 125.0
+offset_bottom = 76.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect16" type="ColorRect" parent="." unique_id=1313571605]
+z_index = -2
+offset_left = 125.0
+offset_top = -1449.0
+offset_right = 143.0
+offset_bottom = 79.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect17" type="ColorRect" parent="." unique_id=1377744056]
+z_index = -2
+offset_left = 74.0
+offset_top = -1449.0
+offset_right = 90.0
+offset_bottom = 76.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect18" type="ColorRect" parent="." unique_id=1082060176]
+z_index = -2
+offset_left = 90.0
+offset_top = -1449.0
+offset_right = 108.0
+offset_bottom = 79.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect20" type="ColorRect" parent="." unique_id=375942302]
+z_index = -2
+offset_left = -90.0
+offset_top = -1449.0
+offset_right = -74.0
+offset_bottom = 80.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect22" type="ColorRect" parent="." unique_id=276603479]
+z_index = -2
+offset_left = -125.0
+offset_top = -1449.0
+offset_right = -108.0
+offset_bottom = 80.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect23" type="ColorRect" parent="." unique_id=1412115392]
+z_index = -2
+offset_left = -108.0
+offset_top = -1449.0
+offset_right = -90.0
+offset_bottom = 83.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect24" type="ColorRect" parent="." unique_id=940498788]
+z_index = -2
+offset_left = -160.0
+offset_top = -1449.0
+offset_right = -143.0
+offset_bottom = 76.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect25" type="ColorRect" parent="." unique_id=760349100]
+z_index = -2
+offset_left = -143.0
+offset_top = -1449.0
+offset_right = -125.0
+offset_bottom = 79.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect26" type="ColorRect" parent="." unique_id=1646775044]
+z_index = -2
+offset_left = -194.0
+offset_top = -1449.0
+offset_right = -178.0
+offset_bottom = 76.0
+color = Color(0.5803922, 0.5803922, 0.5803922, 1)
+
+[node name="ColorRect27" type="ColorRect" parent="." unique_id=1252116664]
+z_index = -2
+offset_left = -178.0
+offset_top = -1449.0
+offset_right = -160.0
+offset_bottom = 79.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="ColorRect28" type="ColorRect" parent="." unique_id=1182996638]
+z_index = -2
+offset_left = -208.0
+offset_top = -1449.0
+offset_right = -194.0
+offset_bottom = 79.0
+color = Color(0.5803922, 0.22745098, 0.22745098, 1)
+
+[node name="GravityPlayer" parent="." unique_id=935501655 node_paths=PackedStringArray("camera", "level_root") instance=ExtResource("1_84suh")]
+z_index = 2
+position = Vector2(-1, 24)
+collision_layer = 129
+collision_mask = 129
+camera = NodePath("../Camera2D")
+level_root = NodePath("..")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=754584187]
+ignore_rotation = false
+
+[node name="Ground" parent="." unique_id=949597587 instance=ExtResource("4_2biyt")]
+position = Vector2(0, 59)
+
+[node name="Spinning" type="Node2D" parent="." unique_id=268163982]
+position = Vector2(0, 124)
+script = ExtResource("5_p0t6k")
+
+[node name="VortexSprite" type="Sprite2D" parent="." unique_id=280404815]
+position = Vector2(-36.5, -235.5)
+texture = ExtResource("5_llm2o")
+
+[node name="Spinning2" type="Node2D" parent="." unique_id=370078521]
+position = Vector2(-36.5, -235.5)
+script = ExtResource("5_p0t6k")
+speed = -0.5
+
+[node name="Balloon" parent="Spinning2" unique_id=980110884 instance=ExtResource("4_p0t6k")]
+position = Vector2(-35.5, -61.5)
+
+[node name="Balloon2" parent="Spinning2" unique_id=2025708291 instance=ExtResource("4_p0t6k")]
+position = Vector2(76.5, 20.5)
+rotation = 2.2177584
+
+[node name="Balloon3" parent="Spinning2" unique_id=1233444468 instance=ExtResource("4_p0t6k")]
+position = Vector2(-48.5, 64.5)
+rotation = -1.8332433
+
+[node name="Crashing" type="Node2D" parent="." unique_id=1816148942]
+position = Vector2(40, -365)
+
+[node name="BasicCirclePlanet" parent="Crashing" unique_id=1024288796 instance=ExtResource("7_pete1")]
+position = Vector2(0, 60)
+speed = 20
+
+[node name="BasicCirclePlanet2" parent="Crashing" unique_id=52925805 instance=ExtResource("7_pete1")]
+position = Vector2(0, -60)
+speed = 20
+
+[node name="Crashing2" type="Node2D" parent="." unique_id=287552387]
+position = Vector2(-1, -530)
+rotation = -0.7853982
+
+[node name="BasicCirclePlanet" parent="Crashing2" unique_id=2128264916 instance=ExtResource("7_pete1")]
+position = Vector2(0, 60)
+speed = 20
+
+[node name="BasicCirclePlanet2" parent="Crashing2" unique_id=1978960829 instance=ExtResource("7_pete1")]
+position = Vector2(0, -60)
+speed = 20
+
+[node name="BasicCirclePlanet" parent="." unique_id=2084762364 instance=ExtResource("2_wpsyg")]
+position = Vector2(-42, -5)
+
+[node name="BasicCirclePlanet2" parent="." unique_id=310979300 instance=ExtResource("2_wpsyg")]
+position = Vector2(12, -56)
+
+[node name="BasicCirclePlanet3" parent="." unique_id=1715450430 instance=ExtResource("2_wpsyg")]
+position = Vector2(-16, -114)
+
+[node name="FerrisWheelSprite" type="Sprite2D" parent="." unique_id=1171333041]
+z_index = -1
+position = Vector2(52, -711.5)
+texture = ExtResource("8_qbqnr")
+
+[node name="Spinning3" type="Node2D" parent="." unique_id=559487195]
+position = Vector2(80, -713.5)
+script = ExtResource("5_p0t6k")
+speed = -0.5
+
+[node name="BasicCirclePlanet" parent="Spinning3" unique_id=622567195 instance=ExtResource("9_1f15v")]
+position = Vector2(0, 54)
+
+[node name="BasicCirclePlanet2" parent="Spinning3" unique_id=280186222 instance=ExtResource("9_1f15v")]
+position = Vector2(-51, 0)
+
+[node name="Sprite2D" parent="Spinning3/BasicCirclePlanet2" index="0" unique_id=1694375821]
+texture = ExtResource("10_gy4n0")
+
+[node name="BasicCirclePlanet3" parent="Spinning3" unique_id=680874051 instance=ExtResource("9_1f15v")]
+position = Vector2(0, -51)
+
+[node name="BasicCirclePlanet4" parent="Spinning3" unique_id=205857528 instance=ExtResource("9_1f15v")]
+position = Vector2(48, 0)
+
+[node name="Sprite2D" parent="Spinning3/BasicCirclePlanet4" index="0" unique_id=1694375821]
+texture = ExtResource("10_gy4n0")
+
+[node name="StarsLeft" type="Area2D" parent="." unique_id=97109441]
+z_index = -1
+collision_layer = 128
+collision_mask = 128
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StarsLeft" unique_id=225045580]
+position = Vector2(-144, -564)
+shape = SubResource("RectangleShape2D_rptwj")
+
+[node name="ColorRect" type="ColorRect" parent="StarsLeft" unique_id=1637789414]
+offset_left = -218.0
+offset_top = -1184.0
+offset_right = -74.0
+offset_bottom = 80.0
+color = Color(0.5764706, 0.5803922, 0.99607843, 1)
+
+[node name="StarsRight" type="Area2D" parent="." unique_id=1308445638]
+z_index = -1
+position = Vector2(300, 0)
+collision_layer = 128
+collision_mask = 128
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StarsRight" unique_id=1399229345]
+position = Vector2(-144, -570.5791)
+shape = SubResource("RectangleShape2D_rptwj")
+
+[node name="ColorRect" type="ColorRect" parent="StarsRight" unique_id=1653799345]
+offset_left = -226.0
+offset_top = -1184.0
+offset_right = -82.0
+offset_bottom = 80.0
+color = Color(0.5764706, 0.5803922, 0.99607843, 1)
+
+[node name="Balloon" parent="." unique_id=458091299 instance=ExtResource("4_p0t6k")]
+position = Vector2(-44, -624)
+
+[node name="Balloon2" parent="." unique_id=1615193061 instance=ExtResource("4_p0t6k")]
+position = Vector2(0, -624)
+
+[node name="Balloon3" parent="." unique_id=1729590524 instance=ExtResource("4_p0t6k")]
+position = Vector2(41, -624)
+
+[node name="BasicCirclePlanet4" parent="." unique_id=1726760558 instance=ExtResource("11_gy4n0")]
+position = Vector2(29.000002, -794)
+scale = Vector2(1.2904019, 1.2904019)
+
+[node name="BasicCirclePlanet7" parent="." unique_id=600495133 instance=ExtResource("11_gy4n0")]
+position = Vector2(-45, -834)
+
+[node name="BasicCirclePlanet5" parent="." unique_id=931503834 instance=ExtResource("11_gy4n0")]
+position = Vector2(-9, -836.00006)
+scale = Vector2(0.6299681, 0.6299681)
+
+[node name="BasicCirclePlanet8" parent="." unique_id=1772476178 instance=ExtResource("11_gy4n0")]
+position = Vector2(18.999996, -858.00006)
+scale = Vector2(0.7905294, 0.7905294)
+
+[node name="BasicCirclePlanet6" parent="." unique_id=850246069 instance=ExtResource("11_gy4n0")]
+position = Vector2(-17, -794.00006)
+scale = Vector2(0.86532015, 0.86532015)
+
+[node name="VortexSprite2" type="Sprite2D" parent="." unique_id=682820183]
+position = Vector2(-99.5, -933.5)
+texture = ExtResource("5_llm2o")
+
+[node name="Spinning4" type="Node2D" parent="." unique_id=1208333790]
+position = Vector2(-99.5, -933.5)
+script = ExtResource("5_p0t6k")
+speed = -0.5
+
+[node name="Balloon" parent="Spinning4" unique_id=1322288993 instance=ExtResource("4_p0t6k")]
+position = Vector2(-35.5, -61.5)
+
+[node name="Balloon2" parent="Spinning4" unique_id=590336806 instance=ExtResource("4_p0t6k")]
+position = Vector2(76.5, 20.5)
+rotation = 2.2177584
+
+[node name="Balloon3" parent="Spinning4" unique_id=1281191134 instance=ExtResource("4_p0t6k")]
+position = Vector2(-48.5, 64.5)
+rotation = -1.8332433
+
+[node name="Alternator" type="Node2D" parent="." unique_id=1673593506]
+position = Vector2(0, -1119)
+script = ExtResource("12_p3s4m")
+speed = 0.5
+
+[node name="WatchChain" type="Sprite2D" parent="Alternator" unique_id=1160840075]
+texture_repeat = 3
+position = Vector2(0, 78)
+texture = ExtResource("13_ybviv")
+
+[node name="WatchChain2" type="Sprite2D" parent="Alternator" unique_id=55114516]
+texture_repeat = 3
+position = Vector2(0, 64)
+texture = ExtResource("13_ybviv")
+
+[node name="WatchChain3" type="Sprite2D" parent="Alternator" unique_id=1048093396]
+texture_repeat = 3
+position = Vector2(0, 50)
+texture = ExtResource("13_ybviv")
+
+[node name="WatchChain4" type="Sprite2D" parent="Alternator" unique_id=1753412009]
+texture_repeat = 3
+position = Vector2(0, 36)
+texture = ExtResource("13_ybviv")
+
+[node name="WatchChain5" type="Sprite2D" parent="Alternator" unique_id=1146737568]
+texture_repeat = 3
+position = Vector2(0, 22)
+texture = ExtResource("13_ybviv")
+
+[node name="WatchChain6" type="Sprite2D" parent="Alternator" unique_id=970630229]
+texture_repeat = 3
+position = Vector2(0, 8)
+texture = ExtResource("13_ybviv")
+
+[node name="Watch2" parent="Alternator" unique_id=1920978640 instance=ExtResource("14_ybviv")]
+position = Vector2(0, 107)
+
+[node name="BasicCirclePlanet9" parent="." unique_id=282533432 instance=ExtResource("2_wpsyg")]
+position = Vector2(52, -1080)
+
+[node name="BasicCirclePlanet10" parent="." unique_id=1200223980 instance=ExtResource("2_wpsyg")]
+position = Vector2(0, -1125)
+
+[node name="BasicCirclePlanet11" parent="." unique_id=569794141 instance=ExtResource("2_wpsyg")]
+position = Vector2(-38, -1167)
+
+[node name="BasicCirclePlanet12" parent="." unique_id=1287661181 instance=ExtResource("2_wpsyg")]
+z_index = 2
+position = Vector2(-70, -1211)
+
+[node name="Audience" type="Sprite2D" parent="." unique_id=840260852]
+position = Vector2(-0.99999774, -1233)
+scale = Vector2(0.98333335, 0.98)
+texture = ExtResource("15_efig8")
+
+[node name="Crashing3" type="Node2D" parent="." unique_id=1570865481]
+position = Vector2(7, -1240)
+
+[node name="AudienceMembers" type="Sprite2D" parent="Crashing3" unique_id=1286010881]
+position = Vector2(0, -28)
+texture = ExtResource("16_cuuno")
+script = ExtResource("17_cuuno")
+speed = 100
+
+[node name="MovingPlatform" parent="." unique_id=672745828 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(-115, -1203)
+rotation = 1.5707964
+speed = 0
+
+[node name="MovingPlatform2" parent="." unique_id=1598354439 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(-115, -1241)
+rotation = 1.5707964
+speed = 0
+
+[node name="MovingPlatform3" parent="." unique_id=381592025 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(-115, -1279)
+rotation = 1.5707964
+speed = 0
+
+[node name="MovingPlatform4" parent="." unique_id=653041057 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(-115, -1317)
+rotation = 1.5707964
+speed = 0
+
+[node name="MovingPlatform5" parent="." unique_id=1514982612 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(-115, -1355)
+rotation = 1.5707964
+speed = 0
+
+[node name="MovingPlatform6" parent="." unique_id=2115187750 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(-92, -1371)
+rotation = 3.1415927
+speed = 0
+
+[node name="MovingPlatform7" parent="." unique_id=2066103510 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(-54, -1371)
+rotation = 3.1415927
+speed = 0
+
+[node name="MovingPlatform8" parent="." unique_id=1217889780 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(-16, -1371)
+rotation = 3.1415927
+speed = 0
+
+[node name="MovingPlatform9" parent="." unique_id=1709624865 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(22, -1371)
+rotation = 3.1415927
+speed = 0
+
+[node name="MovingPlatform10" parent="." unique_id=507780884 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(60, -1371)
+rotation = 3.1415927
+speed = 0
+
+[node name="MovingPlatform11" parent="." unique_id=1547241738 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(98, -1371)
+rotation = 3.1415927
+speed = 0
+
+[node name="MovingPlatform12" parent="." unique_id=1975815885 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(114, -1355)
+rotation = 4.712389
+speed = 0
+
+[node name="MovingPlatform13" parent="." unique_id=106156856 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(114, -1317)
+rotation = 4.712389
+speed = 0
+
+[node name="MovingPlatform14" parent="." unique_id=1068812621 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(114, -1279)
+rotation = 4.712389
+speed = 0
+
+[node name="MovingPlatform15" parent="." unique_id=1721232871 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(114, -1241)
+rotation = 4.712389
+speed = 0
+
+[node name="MovingPlatform16" parent="." unique_id=184883997 instance=ExtResource("18_7tm47")]
+z_index = 2
+position = Vector2(114, -1203)
+rotation = 4.712389
+speed = 0
+
+[node name="End" parent="." unique_id=1332868050 instance=ExtResource("19_nufih")]
+position = Vector2(96, -1352)
+
+[connection signal="body_entered" from="StarsLeft" to="GravityPlayer" method="_on_stars_left_body_entered"]
+[connection signal="body_exited" from="StarsLeft" to="GravityPlayer" method="_on_stars_left_body_exited"]
+[connection signal="body_entered" from="StarsRight" to="GravityPlayer" method="_on_stars_left_body_entered"]
+[connection signal="body_exited" from="StarsRight" to="GravityPlayer" method="_on_stars_left_body_exited"]
+
+[editable path="Spinning3/BasicCirclePlanet2"]
+[editable path="Spinning3/BasicCirclePlanet4"]

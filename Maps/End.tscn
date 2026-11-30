@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://co0xb73tpt3xt"]
+
+[node name="End" type="Node2D" unique_id=858741857]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=132434760]
+offset_right = 239.0
+offset_bottom = 160.0
+text = "Congratulations on your performance!!
+
+Thanks for playing my game!
+
+- Roman Noodles"
+horizontal_alignment = 1
+vertical_alignment = 1

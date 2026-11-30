@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bivcver8allvv"]
+
+[ext_resource type="Script" uid="uid://bw1alw654d0od" path="res://Scenes/Platforms/end.gd" id="1_sk821"]
+[ext_resource type="Texture2D" uid="uid://bse6x1a6kjrv5" path="res://Assets/Swirl4.png" id="2_xrgp3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rptwj"]
+radius = 14.0
+
+[node name="End" type="Area2D" unique_id=1332868050]
+script = ExtResource("1_sk821")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1956343516]
+texture = ExtResource("2_xrgp3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1250987293]
+shape = SubResource("CircleShape2D_rptwj")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
